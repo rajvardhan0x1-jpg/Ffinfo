@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/api/ff-info", "destination": "/api/ff-info.py" }
+  ]
+}
